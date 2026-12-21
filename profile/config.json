@@ -1,0 +1,31 @@
+{
+  "username": "salaheddine003",
+  "name": "Salaheddine ABBAR",
+  "shortName": "SALAH",
+  "role": "Generative AI Engineer · Data Engineer",
+  "tagline": "Building useful intelligence from data, models and systems.",
+  "location": "France",
+  "about": [
+    {"date":"2025–2026","title":"Agentic AI & RAG","detail":"LLM assistants, semantic retrieval, evaluation and production APIs"},
+    {"date":"2025","title":"Applied computer vision","detail":"Object detection, OCR and automated document understanding"},
+    {"date":"2024–2025","title":"Generative models & research","detail":"Text-to-3D, multimodal learning and visual computing"},
+    {"date":"2022–2024","title":"Data systems","detail":"ETL, distributed processing, cloud data and analytics"}
+  ],
+  "stack":[
+    ["PY","Python","Language"],["SQL","SQL","Language"],["LLM","LLMs","AI"],["LC","LangChain","AI"],["LG","LangGraph","AI"],["MCP","MCP","AI"],["PT","PyTorch","ML"],["CV","OpenCV","Vision"],
+    ["SP","PySpark","Data"],["AF","Airflow","Data"],["DBT","dbt","Data"],["FA","FastAPI","API"],["AZ","Azure","Cloud"],["DK","Docker","DevOps"],["K8","Kubernetes","DevOps"],["GIT","Git","Tools"]
+  ],
+  "projects":[
+    {"repo":"Assistant-IA-multi-agents---Protocole-MCP","title":"Multi-Agent AI Assistant","description":"An assistant using agents, memory, intent routing and MCP-style tools.","language":"Python","tags":["Agentic AI","FastAPI","MCP"]},
+    {"repo":"Pipeline-ETL-DataOps","title":"Pipeline ETL DataOps","description":"An automated data pipeline with validation, PostgreSQL and Docker.","language":"Python","tags":["ETL","DataOps","Docker"]},
+    {"repo":"Face-Recognition-Performance-and-Efficiency-A-Comparative-Study-of-PCA-and-a-Machine-Learning-Model","title":"Face Recognition Study","description":"A comparative study of PCA and machine learning for face recognition.","language":"Jupyter Notebook","tags":["Computer Vision","PCA","ML"]},
+    {"repo":"Infrastructure-as-Code-sur-AWS-avec-Terraform","title":"AWS Infrastructure as Code","description":"Reusable Terraform infrastructure for cloud networking and compute.","language":"HCL","tags":["AWS","Terraform","Cloud"]}
+  ],
+  "links":[
+    {"label":"GitHub","icon":"GH","url":"https://github.com/salaheddine003"},
+    {"label":"LinkedIn","icon":"in","url":"https://www.linkedin.com/in/salaheddine-abbar-703b9721a"},
+    {"label":"Email","icon":"@","url":"mailto:salaheddine.abbar@gmail.com"}
+  ],
+  "catalogue":"https://github.com/salaheddine003/salaheddine003/blob/main/PROJECT_PORTFOLIO_2021_2025.md",
+  "avatar":"identicon"
+}

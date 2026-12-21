@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="397" height="82" viewBox="0 0 397 82" role="img" aria-label="GitHub"><title>GitHub</title><style>
+@keyframes pixel {0%,4%{opacity:.12} 17%,82%{opacity:1} 92%{opacity:.25} 100%{opacity:.12}}
+@keyframes appear {0%,4%{opacity:.12} 17%,85%{opacity:1} 95%,100%{opacity:.28}}
+@keyframes glow {0%,18%,86%,100%{opacity:.45} 45%,70%{opacity:1}}
+.px{animation:pixel 12s infinite;animation-delay:var(--delay,0s)}
+.reveal{animation:appear 12s infinite;animation-delay:var(--delay,0s)}
+.glow{animation:glow 12s infinite}
+@media (prefers-reduced-motion:reduce){.px,.reveal,.glow{animation:none!important;opacity:1!important}}
+</style>
+ <rect x="1" y="1" width="395" height="80" rx="18" fill="#0D1526" stroke="#27425C" stroke-width="2"/>
+ <rect x="16" y="16" width="49" height="49" rx="12" fill="#18384A" /><text x="40" y="47" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="20" font-weight="700" fill="#54F0D8" text-anchor="middle">GH</text><text x="78" y="48" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#F1F7FF" >GitHub</text><text x="373" y="48" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="20" font-weight="700" fill="#54F0D8" text-anchor="end">↗</text></svg>
