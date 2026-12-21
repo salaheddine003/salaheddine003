@@ -1,12 +1,13 @@
 {
-  "source": "Public GitHub profile",
+  "source": "GitHub GraphQL public data",
   "publicRepos": 57,
   "followers": 15,
-  "following": 22,
-  "stars": null,
-  "commits": null,
-  "pullRequests": null,
-  "issues": null,
+  "following": 21,
+  "stars": 0,
+  "commits": 38,
+  "pullRequests": 0,
+  "issues": 0,
+  "totalContributions": 87,
   "days": [
     {
       "date": "2025-12-21",
@@ -1835,10 +1836,85 @@
     },
     {
       "date": "2026-12-21",
-      "contributionCount": 0,
+      "contributionCount": 1,
       "weekday": 1
     }
   ],
-  "languages": [],
-  "totalContributions": 86
+  "languages": [
+    {
+      "name": "Jupyter Notebook",
+      "bytes": 3234200,
+      "color": "#DA5B0B"
+    },
+    {
+      "name": "Python",
+      "bytes": 724890,
+      "color": "#3572A5"
+    },
+    {
+      "name": "HTML",
+      "bytes": 223171,
+      "color": "#e34c26"
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 60253,
+      "color": "#f1e05a"
+    },
+    {
+      "name": "CSS",
+      "bytes": 43805,
+      "color": "#663399"
+    },
+    {
+      "name": "Scala",
+      "bytes": 28206,
+      "color": "#c22d40"
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 27287,
+      "color": "#012456"
+    },
+    {
+      "name": "R",
+      "bytes": 12798,
+      "color": "#198CE7"
+    },
+    {
+      "name": "HCL",
+      "bytes": 9605,
+      "color": "#844FBA"
+    },
+    {
+      "name": "CQL",
+      "bytes": 6907,
+      "color": "#006091"
+    },
+    {
+      "name": "Shell",
+      "bytes": 6750,
+      "color": "#89e051"
+    },
+    {
+      "name": "Batchfile",
+      "bytes": 3079,
+      "color": "#C1F12E"
+    },
+    {
+      "name": "Java",
+      "bytes": 897,
+      "color": "#b07219"
+    },
+    {
+      "name": "Makefile",
+      "bytes": 638,
+      "color": "#427819"
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 433,
+      "color": "#384d54"
+    }
+  ]
 }
