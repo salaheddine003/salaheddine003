@@ -2,6 +2,9 @@
 <div align="center">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/hero-dark.svg"><img src="profile/cards/hero-light.svg" alt="Salaheddine ABBAR — Generative AI Engineer · Data Engineer" width="100%"></picture>
+
+<strong><a href="https://www.linkedin.com/in/salaheddine-abbar-703b9721a">Connect with me on LinkedIn</a></strong>
+
 </div>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="Career milestones: Agentic AI, RAG, Computer Vision, AI research and data systems" width="100%"></picture>
